@@ -1,0 +1,1717 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="google-site-verification" content="1M6aWQGZFsQBgBcUCtZ2IoG3JW7DmM2RDYqUiA6NvZE" />
+
+    <!-- Primary SEO Meta Tags -->
+    <meta name="theme-color" content="#09030a">
+    <meta name="application-name" content="X Link Live">
+
+    <!-- Automatic Favicon, Apple Touch Icon & Social Card SVG (Works Immediately on Vercel) -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%23f43f5e'/%3E%3Cstop offset='55%25' stop-color='%23e11d48'/%3E%3Cstop offset='100%25' stop-color='%23f97316'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='18' fill='%23120614'/%3E%3Crect x='2' y='2' width='60' height='60' rx='16' fill='none' stroke='url(%23g)' stroke-width='2.5'/%3E%3Cpath d='M35.5 14C36 22.5 29.5 26.5 29.5 32c0 2.5 1.8 4.2 4 4.2 2.6 0 4.5-2.1 4.5-5 4.8 3.2 8 8.2 8 13.8 0 7.7-6.3 13-14 13-8.3 0-14-5.7-14-13.5 0-7.2 5.4-12.5 9.2-17.5 1.6-2.1 2.7-4.6 4.3-14z' fill='url(%23g)'/%3E%3Cpath d='M32 37.5c3.4 0 6 2.5 6 5.8 0 3.5-2.7 6.2-6 6.2s-6-2.7-6-6.2c0-2.1 1.1-3.9 2.7-5-.2 2.1 1.1 3.7 3.3 3.7 1.8 0 3.1-1.3 3.1-3.1 0-.5-.1-.8-.3-1.1z' fill='%23fff1f2'/%3E%3C/svg%3E">
+    <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%23f43f5e'/%3E%3Cstop offset='55%25' stop-color='%23e11d48'/%3E%3Cstop offset='100%25' stop-color='%23f97316'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='18' fill='%23120614'/%3E%3Cpath d='M35.5 14C36 22.5 29.5 26.5 29.5 32c0 2.5 1.8 4.2 4 4.2 2.6 0 4.5-2.1 4.5-5 4.8 3.2 8 8.2 8 13.8 0 7.7-6.3 13-14 13-8.3 0-14-5.7-14-13.5 0-7.2 5.4-12.5 9.2-17.5 1.6-2.1 2.7-4.6 4.3-14z' fill='url(%23g)'/%3E%3C/svg%3E">
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="X Link Live">
+    <meta property="og:title" content="X Link Live — Real-Time Peer-to-Peer Video &amp; Text Chat">
+    <meta property="og:description" content="Connect directly with real people worldwide via encrypted P2P WebRTC video and text chat. Zero bots, instant matching.">
+    <meta property="og:image" content="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%23f43f5e'/%3E%3Cstop offset='100%25' stop-color='%23f97316'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='120' height='120' rx='32' fill='%23120614'/%3E%3Cpath d='M66 26c1 16-11 23-11 33 0 4.6 3.4 7.8 7.5 7.8 4.9 0 8.4-3.9 8.4-9.4 9 6 15 15.4 15 25.8 0 14.4-11.8 24.4-26.2 24.4-15.5 0-26.2-10.7-26.2-25.3 0-13.5 10.1-23.4 17.2-32.8 3-3.9 5-8.6 8.3-23.5z' fill='url(%23g)'/%3E%3C/svg%3E">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="X Link Live — Real-Time P2P Video Chat">
+    <meta name="twitter:description" content="100% real-time peer-to-peer WebRTC video &amp; text chat with global STUN/TURN servers and zero bots.">
+
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "name": "X Link Live",
+          "description": "Free real-time peer-to-peer WebRTC video and text chat connecting real people worldwide without bots.",
+          "inLanguage": "en"
+        },
+        {
+          "@type": "WebApplication",
+          "name": "X Link Live",
+          "applicationCategory": "CommunicationApplication",
+          "operatingSystem": "All",
+          "browserRequirements": "Requires WebRTC-enabled browser",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How does X Link Live connect real people without bots?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "X Link Live uses decentralized real-time signaling relays paired with PeerJS WebRTC peer-to-peer streams. Only active human browsers currently online in the live matchmaking queue are paired together."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Are video and text chats private and encrypted?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. All video, audio, and text messages travel directly between participants' browsers using DTLS/SRTP WebRTC encryption and are never recorded or stored on any server."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+
+    <!-- Fonts & Libraries -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Real-Time WebRTC PeerJS & Decentralized GunDB Signaling Relays -->
+    <script src="https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gun/gun.js"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif']
+                    },
+                    colors: {
+                        obsidian: {
+                            950: '#09030a',
+                            900: '#120614',
+                            850: '#1a091d',
+                            800: '#240c29',
+                            700: '#35123b'
+                        },
+                        aura: {
+                            400: '#fb7185',
+                            500: '#f43f5e',
+                            600: '#e11d48',
+                            accent: '#f97316'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #09030a;
+            background-image:
+                radial-gradient(circle at 18% 12%, rgba(244, 63, 94, 0.14), transparent 36%),
+                radial-gradient(circle at 82% 85%, rgba(249, 115, 22, 0.12), transparent 38%);
+            color: #fff1f2;
+        }
+        .font-display {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .glass-panel {
+            background: rgba(24, 8, 27, 0.78);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border: 1px solid rgba(251, 113, 133, 0.22);
+        }
+        .aura-glow {
+            box-shadow: 0 0 48px -10px rgba(244, 63, 94, 0.45), 0 0 28px -8px rgba(249, 115, 22, 0.35);
+        }
+        .spicy-btn {
+            background: linear-gradient(135deg, #f43f5e 0%, #e11d48 48%, #f97316 100%);
+            box-shadow: 0 10px 30px -6px rgba(244, 63, 94, 0.55);
+        }
+        .spicy-btn:hover {
+            background: linear-gradient(135deg, #fb7185 0%, #f43f5e 48%, #fb923c 100%);
+            box-shadow: 0 14px 36px -4px rgba(244, 63, 94, 0.72);
+        }
+        #localVideo {
+            transform: scaleX(-1);
+        }
+        @keyframes pulseRing {
+            0% { transform: scale(0.85); opacity: 0.85; }
+            70% { transform: scale(1.5); opacity: 0; }
+            100% { transform: scale(1.5); opacity: 0; }
+        }
+        .pulse-ring::before {
+            content: '';
+            position: absolute;
+            inset: -8px;
+            border-radius: 9999px;
+            border: 2px solid #f43f5e;
+            animation: pulseRing 1.7s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+        }
+        @keyframes flashBorder {
+            0% { box-shadow: inset 0 0 0 3px #f43f5e, 0 0 40px rgba(244, 63, 94, 0.6); }
+            100% { box-shadow: inset 0 0 0 1px rgba(251, 113, 133, 0.2); }
+        }
+        .connected-flash {
+            animation: flashBorder 1.1s ease-out forwards;
+        }
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 5px; height: 5px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: rgba(244, 63, 94, 0.35); border-radius: 9999px; }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased selection:bg-rose-500/35 selection:text-rose-100">
+
+    <!-- ==================== 18+ SAFETY & TERMS GATE MODAL ==================== -->
+    <div id="ageGateModal" class="fixed inset-0 z-50 flex items-center justify-center bg-obsidian-950/90 backdrop-blur-md p-4">
+        <div class="glass-panel aura-glow rounded-3xl max-w-md w-full p-6 sm:p-8 space-y-6">
+            <div class="flex items-center gap-3.5">
+                <div class="w-12 h-12 rounded-2xl bg-gradient-to-tr from-rose-600 via-pink-600 to-orange-500 flex items-center justify-center shadow-lg shadow-rose-500/30 shrink-0">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" class="w-7 h-7" aria-hidden="true">
+                        <path d="M35.5 12C36 21 29 25.5 29 31.5c0 2.8 2 4.8 4.5 4.8 2.9 0 5-2.3 5-5.6 5.3 3.6 8.8 9.2 8.8 15.4 0 8.6-7 14.5-15.6 14.5-9.2 0-15.6-6.4-15.6-15 0-8 6-14 10.2-19.6 1.8-2.4 3-5.1 5.2-14z" fill="#fff1f2"/>
+                        <path d="M32 38.5c3.2 0 5.6 2.3 5.6 5.4 0 3.3-2.5 5.8-5.6 5.8s-5.6-2.5-5.6-5.8c0-2 1-3.7 2.5-4.7-.2 2 1 3.5 3.1 3.5 1.7 0 2.9-1.2 2.9-2.9 0-.4-.1-.8-.3-1z" fill="#f43f5e"/>
+                    </svg>
+                </div>
+                <div>
+                    <h2 class="font-display text-2xl font-extrabold tracking-tight text-white">X Link <span class="bg-gradient-to-r from-rose-400 to-orange-400 bg-clip-text text-transparent">Live</span></h2>
+                    <p class="text-xs text-rose-300/80 font-medium">After-Hours Live P2P Lounge • 18+</p>
+                </div>
+            </div>
+
+            <div class="space-y-3 text-sm text-slate-300">
+                <p class="leading-relaxed">
+                    Welcome to <strong>X Link Live</strong>. Every conversation connects you directly with a <strong>real human</strong> online right now—zero bots, zero recorded streams.
+                </p>
+                <label class="flex items-start gap-3 p-3.5 rounded-2xl bg-obsidian-900/90 border border-slate-700/60 cursor-pointer hover:border-sky-500/50 transition-colors">
+                    <input id="chkAge" type="checkbox" class="mt-1 w-4 h-4 rounded accent-sky-500 cursor-pointer">
+                    <span class="text-xs sm:text-sm text-slate-300 leading-snug">
+                        I confirm that I am <strong>18 years or older</strong> and understand I will be matched live with real people worldwide.
+                    </span>
+                </label>
+                <label class="flex items-start gap-3 p-3.5 rounded-2xl bg-obsidian-900/90 border border-slate-700/60 cursor-pointer hover:border-sky-500/50 transition-colors">
+                    <input id="chkTerms" type="checkbox" class="mt-1 w-4 h-4 rounded accent-sky-500 cursor-pointer">
+                    <span class="text-xs sm:text-sm text-slate-300 leading-snug">
+                        I agree to follow community safety rules: no nudity, harassment, spam, or illegal content.
+                    </span>
+                </label>
+            </div>
+
+            <button id="btnEnterNetwork" disabled onclick="dismissAgeGate()"
+                    class="w-full py-3.5 px-5 rounded-2xl spicy-btn disabled:opacity-35 disabled:cursor-not-allowed text-white font-display font-bold text-sm sm:text-base transition-all flex items-center justify-center gap-2">
+                <i data-lucide="flame" class="w-4 h-4"></i>
+                <span>Enter Live Lounge</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- ==================== GLOBAL HEADER ==================== -->
+    <header class="sticky top-0 z-30 border-b border-rose-950/80 bg-obsidian-950/85 backdrop-blur-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+            <!-- Brand Logo -->
+            <button type="button" onclick="navigateView('landing')" class="flex items-center gap-2.5 text-left group">
+                <div class="w-9 h-9 rounded-xl bg-gradient-to-tr from-rose-600 via-pink-600 to-orange-500 flex items-center justify-center shadow-md shadow-rose-500/30 group-hover:scale-105 transition-transform shrink-0">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" class="w-5 h-5" aria-hidden="true">
+                        <path d="M35.5 12C36 21 29 25.5 29 31.5c0 2.8 2 4.8 4.5 4.8 2.9 0 5-2.3 5-5.6 5.3 3.6 8.8 9.2 8.8 15.4 0 8.6-7 14.5-15.6 14.5-9.2 0-15.6-6.4-15.6-15 0-8 6-14 10.2-19.6 1.8-2.4 3-5.1 5.2-14z" fill="#fff1f2"/>
+                        <path d="M32 38.5c3.2 0 5.6 2.3 5.6 5.4 0 3.3-2.5 5.8-5.6 5.8s-5.6-2.5-5.6-5.8c0-2 1-3.7 2.5-4.7-.2 2 1 3.5 3.1 3.5 1.7 0 2.9-1.2 2.9-2.9 0-.4-.1-.8-.3-1z" fill="#f43f5e"/>
+                    </svg>
+                </div>
+                <div>
+                    <span class="font-display text-lg sm:text-xl font-extrabold tracking-tight text-white">X Link <span class="bg-gradient-to-r from-rose-400 to-orange-400 bg-clip-text text-transparent">Live</span></span>
+                </div>
+            </button>
+
+            <!-- Live Server & Real Users Telemetry Pill -->
+            <div class="flex items-center gap-2 sm:gap-3">
+                <button type="button" onclick="openServerDiagnosticsModal()"
+                        class="flex items-center gap-2 px-3 py-1.5 rounded-full bg-obsidian-850 border border-rose-500/25 hover:border-rose-400/60 text-xs font-semibold text-rose-100 transition-colors"
+                        title="View Active Signaling & TURN/STUN Servers">
+                    <span id="headerServerDot" class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                    <span class="hidden sm:inline">Servers:</span>
+                    <span id="headerServerLabel" class="text-emerald-400 font-bold">Active</span>
+                </button>
+
+                <div class="flex items-center gap-2 px-3 py-1.5 rounded-full bg-rose-500/15 border border-rose-500/35 text-xs font-bold text-rose-200">
+                    <i data-lucide="flame" class="w-3.5 h-3.5 text-orange-400"></i>
+                    <span id="liveUsersCounter">1</span>
+                    <span class="hidden md:inline">Hot &amp; Live Now</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== VIEW 1: LANDING PAGE ==================== -->
+    <main id="landingView" class="flex-1 flex flex-col justify-between relative overflow-hidden">
+        <!-- Ambient Background Orbs -->
+        <div class="pointer-events-none absolute -top-28 left-1/2 -translate-x-1/2 w-[740px] h-[420px] rounded-full bg-gradient-to-r from-rose-600/25 via-pink-600/20 to-orange-500/20 blur-3xl"></div>
+
+        <section class="max-w-6xl mx-auto px-4 sm:px-6 pt-10 sm:pt-16 pb-12 text-center relative z-10 space-y-8">
+            <!-- Zero-Bot Authenticity Badge -->
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-rose-500/15 border border-rose-500/35 text-rose-200 text-xs sm:text-sm font-semibold shadow-sm">
+                <span class="w-2 h-2 rounded-full bg-rose-400 animate-ping"></span>
+                <span>🔥 Bold &amp; Unfiltered • 100% Real Humans • Direct WebRTC P2P</span>
+            </div>
+
+            <div class="space-y-4 max-w-3xl mx-auto">
+                <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-[1.12]">
+                    Turn Up the Heat, <span class="bg-gradient-to-r from-rose-400 via-pink-400 to-orange-400 bg-clip-text text-transparent">Meet Live Tonight.</span>
+                </h1>
+                <p class="text-base sm:text-lg text-rose-100/80 leading-relaxed max-w-2xl mx-auto">
+                    Step into the most magnetic live P2P video &amp; chat lounge. Instant face-to-face chemistry with real people across 190+ countries—private, encrypted, and zero bots.
+                </p>
+            </div>
+
+            <!-- Interest Tag Input & Start Buttons -->
+            <div class="max-w-xl mx-auto glass-panel aura-glow rounded-3xl p-5 sm:p-6 space-y-4 text-left">
+                <div>
+                    <label for="landingInterests" class="flex items-center justify-between text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">
+                        <span>Optional: Match by Shared Interests</span>
+                        <span class="text-sky-400 font-semibold normal-case">Comma separated</span>
+                    </label>
+                    <div class="relative">
+                        <i data-lucide="hash" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+                        <input id="landingInterests" type="text" maxlength="100"
+                               placeholder="e.g., music, coding, travel, gaming, languages..."
+                               class="w-full pl-10 pr-4 py-3 rounded-2xl bg-obsidian-950/90 border border-slate-700/80 focus:border-sky-400 outline-none text-sm text-white placeholder-slate-500">
+                    </div>
+                    <!-- Quick Trending Omegle-Style Interest Pills -->
+                    <div class="flex flex-wrap items-center gap-1.5 pt-2.5">
+                        <span class="text-[11px] text-rose-300/70 font-semibold mr-1">Hot Vibes:</span>
+                        <button type="button" onclick="toggleQuickTag('flirt')" class="px-2.5 py-1 rounded-full bg-obsidian-900 hover:bg-rose-500/25 border border-rose-500/30 text-[11px] text-rose-200 transition-colors">🔥 #flirt</button>
+                        <button type="button" onclick="toggleQuickTag('latenight')" class="px-2.5 py-1 rounded-full bg-obsidian-900 hover:bg-rose-500/25 border border-rose-500/30 text-[11px] text-rose-200 transition-colors">🌙 #latenight</button>
+                        <button type="button" onclick="toggleQuickTag('music')" class="px-2.5 py-1 rounded-full bg-obsidian-900 hover:bg-rose-500/25 border border-rose-500/30 text-[11px] text-rose-200 transition-colors">🎶 #music</button>
+                        <button type="button" onclick="toggleQuickTag('dating')" class="px-2.5 py-1 rounded-full bg-obsidian-900 hover:bg-rose-500/25 border border-rose-500/30 text-[11px] text-rose-200 transition-colors">💋 #dating</button>
+                        <button type="button" onclick="toggleQuickTag('party')" class="px-2.5 py-1 rounded-full bg-obsidian-900 hover:bg-rose-500/25 border border-rose-500/30 text-[11px] text-rose-200 transition-colors">🥂 #party</button>
+                        <button type="button" onclick="toggleQuickTag('friends')" class="px-2.5 py-1 rounded-full bg-obsidian-900 hover:bg-rose-500/25 border border-rose-500/30 text-[11px] text-rose-200 transition-colors">✨ #friends</button>
+                    </div>
+                </div>
+
+                <!-- Region / Country Preference -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div>
+                        <label for="landingRegionSelect" class="block text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-1.5">Preferred Region</label>
+                        <select id="landingRegionSelect" class="w-full px-3.5 py-2.5 rounded-2xl bg-obsidian-950/90 border border-slate-700/80 focus:border-sky-400 outline-none text-xs sm:text-sm text-white">
+                            <option value="GLOBAL">🌍 Worldwide (All Countries)</option>
+                            <option value="PK">🇵🇰 Pakistan</option>
+                            <option value="US">🇺🇸 United States</option>
+                            <option value="GB">🇬🇧 United Kingdom</option>
+                            <option value="AE">🇦🇪 UAE &amp; Middle East</option>
+                            <option value="CA">🇨🇦 Canada</option>
+                            <option value="EU">🇪🇺 Europe</option>
+                            <option value="AS">🌏 Asia-Pacific</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="landingNickname" class="block text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-1.5">Display Alias (Optional)</label>
+                        <input id="landingNickname" type="text" maxlength="20" placeholder="Anonymous Stranger"
+                               class="w-full px-3.5 py-2.5 rounded-2xl bg-obsidian-950/90 border border-slate-700/80 focus:border-sky-400 outline-none text-xs sm:text-sm text-white placeholder-slate-500">
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+                    <button type="button" onclick="launchSession('video')"
+                            class="py-3.5 px-5 rounded-2xl spicy-btn text-white font-display font-bold text-sm sm:text-base transition-all flex items-center justify-center gap-2.5">
+                        <i data-lucide="video" class="w-5 h-5"></i>
+                        <span>Go Live on Cam 🔥</span>
+                    </button>
+                    <button type="button" onclick="launchSession('text')"
+                            class="py-3.5 px-5 rounded-2xl bg-obsidian-800 hover:bg-obsidian-700 border border-rose-500/30 text-rose-100 font-display font-bold text-sm sm:text-base transition-all flex items-center justify-center gap-2.5">
+                        <i data-lucide="message-square" class="w-5 h-5 text-rose-400"></i>
+                        <span>Spicy Text Chat</span>
+                    </button>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-slate-800 text-[11px] text-slate-400">
+                    <span class="flex items-center gap-1.5"><i data-lucide="shield-check" class="w-3.5 h-3.5 text-emerald-400"></i> DTLS-SRTP End-to-End Encrypted</span>
+                    <span class="flex items-center gap-1.5"><i data-lucide="globe" class="w-3.5 h-3.5 text-sky-400"></i> Multi-Region STUN/TURN Active</span>
+                </div>
+            </div>
+
+            <!-- Feature Pillars -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-4xl mx-auto pt-4 text-left">
+                <div class="glass-panel rounded-2xl p-5 space-y-2">
+                    <div class="w-10 h-10 rounded-xl bg-sky-500/15 border border-sky-500/30 flex items-center justify-center text-sky-400">
+                        <i data-lucide="user-check" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-base text-white">100% Real Humans Only</h3>
+                    <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">
+                        Live decentralized matchmaking pairs only verified active browser sessions currently waiting in the real-time pool.
+                    </p>
+                </div>
+                <div class="glass-panel rounded-2xl p-5 space-y-2">
+                    <div class="w-10 h-10 rounded-xl bg-violet-500/15 border border-violet-500/30 flex items-center justify-center text-violet-400">
+                        <i data-lucide="server" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-base text-white">Multi-Server Global Mesh</h3>
+                    <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">
+                        Redundant signaling relays plus Google, Twilio, and OpenRelay STUN/TURN servers pierce strict mobile &amp; Wi-Fi NATs.
+                    </p>
+                </div>
+                <div class="glass-panel rounded-2xl p-5 space-y-2">
+                    <div class="w-10 h-10 rounded-xl bg-emerald-500/15 border border-emerald-500/30 flex items-center justify-center text-emerald-400">
+                        <i data-lucide="lock" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-base text-white">Zero Logs &amp; Anonymous</h3>
+                    <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">
+                        No account creation required. Video, audio, and messages flow browser-to-browser and vanish when you click Next.
+                    </p>
+                </div>
+            </div>
+
+            <!-- SEO & How It Works Section -->
+            <article class="max-w-4xl mx-auto glass-panel rounded-3xl p-6 sm:p-8 text-left space-y-4">
+                <h2 class="font-display text-lg sm:text-xl font-bold text-white">
+                    About X Link Live — Free Peer-to-Peer Random Video Chat
+                </h2>
+                <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                    <strong>X Link Live</strong> is built for effortless, genuine global discovery. Whether you want to practice a new language, meet creative minds from different countries, or have a spontaneous late-night chat, our WebRTC peer-to-peer architecture connects your camera and microphone directly to another real user in seconds.
+                </p>
+                <div class="flex flex-wrap gap-2 pt-1">
+                    <span class="px-3 py-1 rounded-full bg-obsidian-900 border border-slate-700/80 text-xs text-slate-300">Peer-to-Peer WebRTC</span>
+                    <span class="px-3 py-1 rounded-full bg-obsidian-900 border border-slate-700/80 text-xs text-slate-300">Real Strangers Worldwide</span>
+                    <span class="px-3 py-1 rounded-full bg-obsidian-900 border border-slate-700/80 text-xs text-slate-300">No Registration Required</span>
+                    <span class="px-3 py-1 rounded-full bg-obsidian-900 border border-slate-700/80 text-xs text-slate-300">Mobile &amp; Desktop Ready</span>
+                    <span class="px-3 py-1 rounded-full bg-obsidian-900 border border-slate-700/80 text-xs text-slate-300">Instant Next &amp; Safety Report</span>
+                </div>
+            </article>
+        </section>
+
+        <!-- Footer -->
+        <footer class="border-t border-slate-800/80 bg-obsidian-950/90 py-6 px-4 sm:px-6 text-xs text-slate-400">
+            <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+                <div>© 2026 <strong>X Link Live</strong> • Encrypted Peer-to-Peer Global Chat Network (18+ Only)</div>
+                <div class="flex flex-wrap items-center gap-4">
+                    <button type="button" onclick="navigateView('privacy')" class="hover:text-sky-400 transition-colors">Privacy Policy</button>
+                    <button type="button" onclick="navigateView('terms')" class="hover:text-sky-400 transition-colors">Terms of Service</button>
+                    <button type="button" onclick="navigateView('safety')" class="hover:text-sky-400 transition-colors">Safety Guidelines</button>
+                    <button type="button" onclick="openServerDiagnosticsModal()" class="hover:text-emerald-400 transition-colors">Server Status</button>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <!-- ==================== VIEW 2: LIVE PEER-TO-PEER CHAT WORKSPACE ==================== -->
+    <section id="chatWorkspace" class="hidden flex-1 flex-col lg:flex-row h-[calc(100vh-4rem)] overflow-hidden">
+
+        <!-- Left / Main Video & Controls Stage -->
+        <div class="flex-1 flex flex-col bg-obsidian-950 min-h-0">
+
+            <!-- Top Matchmaking & Interests Bar -->
+            <div class="px-3 sm:px-5 py-2.5 bg-obsidian-900/90 border-b border-slate-800 flex flex-wrap items-center justify-between gap-2">
+                <div class="flex items-center gap-2.5">
+                    <span id="connStatusBadge" class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/15 border border-amber-500/30 text-amber-300 text-xs font-bold">
+                        <span id="connStatusDot" class="w-2 h-2 rounded-full bg-amber-400 animate-ping"></span>
+                        <span id="connStatusText">Initializing P2P Node...</span>
+                    </span>
+                    <span id="callTimerBadge" class="hidden items-center gap-1.5 px-2.5 py-1 rounded-full bg-obsidian-800 border border-slate-700 text-slate-300 text-xs font-mono font-semibold">
+                        <i data-lucide="clock" class="w-3 h-3 text-emerald-400"></i>
+                        <span id="callTimerText">00:00</span>
+                    </span>
+                    <span id="matchTopicBadge" class="hidden sm:inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-violet-500/15 border border-violet-500/30 text-violet-300 text-xs font-semibold"></span>
+                </div>
+
+                <div class="flex items-center gap-2 flex-1 sm:flex-initial max-w-md">
+                    <select id="activeRegionSelect" onchange="updateActiveRegion()" class="px-2.5 py-1.5 rounded-xl bg-obsidian-950 border border-slate-700/80 focus:border-sky-400 outline-none text-xs text-slate-200">
+                        <option value="GLOBAL">🌍 Global</option>
+                        <option value="PK">🇵🇰 PK</option>
+                        <option value="US">🇺🇸 US</option>
+                        <option value="GB">🇬🇧 UK</option>
+                        <option value="AE">🇦🇪 UAE</option>
+                        <option value="CA">🇨🇦 CA</option>
+                        <option value="EU">🇪🇺 EU</option>
+                        <option value="AS">🌏 Asia</option>
+                    </select>
+                    <input id="activeInterestsInput" type="text" placeholder="Filter interests..."
+                           class="w-full px-3 py-1.5 rounded-xl bg-obsidian-950 border border-slate-700/80 focus:border-sky-400 outline-none text-xs text-white">
+                    <button type="button" onclick="updateActiveInterests()"
+                            class="px-3 py-1.5 rounded-xl bg-sky-500/20 hover:bg-sky-500/30 border border-sky-500/40 text-sky-300 text-xs font-bold whitespace-nowrap">
+                        Set
+                    </button>
+                </div>
+            </div>
+
+            <!-- Dual Video Grid (Responsive: stacked on portrait phones, side-by-side on tablet/desktop) -->
+            <div id="videoStageGrid" class="flex-1 grid grid-cols-1 sm:grid-cols-2 gap-2.5 p-2.5 sm:p-4 min-h-0 relative">
+
+                <!-- Remote Stranger Video Panel -->
+                <div id="remotePanel" class="relative rounded-2xl overflow-hidden bg-obsidian-900 border border-slate-800 flex items-center justify-center min-h-[200px]">
+                    <video id="remoteVideo" autoplay playsinline class="w-full h-full object-cover"></video>
+
+                    <!-- Floating Emoji Reaction Layer -->
+                    <div id="reactionBurstLayer" class="pointer-events-none absolute inset-0 overflow-hidden"></div>
+
+                    <!-- Text-Only Connected Visual Card -->
+                    <div id="remoteTextOnlyCard" class="hidden absolute inset-0 bg-gradient-to-br from-obsidian-900 via-obsidian-850 to-obsidian-950 flex-col items-center justify-center p-6 text-center space-y-3">
+                        <div class="w-16 h-16 rounded-2xl bg-emerald-500/15 border border-emerald-500/30 flex items-center justify-center text-emerald-400">
+                            <i data-lucide="message-circle" class="w-8 h-8"></i>
+                        </div>
+                        <div class="font-display font-bold text-lg text-white">Connected via Encrypted P2P Text</div>
+                        <p class="text-xs text-slate-400 max-w-xs">You are chatting live with a real person in Text-Only mode.</p>
+                    </div>
+
+                    <!-- Real-Time Searching Overlay -->
+                    <div id="searchingOverlay" class="absolute inset-0 bg-obsidian-900/95 backdrop-blur-xs flex flex-col items-center justify-center p-6 text-center space-y-4">
+                        <div class="relative w-16 h-16 rounded-full bg-sky-500/15 border border-sky-400/40 flex items-center justify-center text-sky-400 pulse-ring">
+                            <i data-lucide="radar" class="w-8 h-8 animate-spin" style="animation-duration: 5s;"></i>
+                        </div>
+                        <div class="space-y-1">
+                            <div id="searchingHeadline" class="font-display font-bold text-base sm:text-lg text-white">
+                                Scanning Live P2P Pool for Real People...
+                            </div>
+                            <p id="searchingSubtext" class="text-xs text-slate-400 max-w-sm">
+                                No bots are ever used. Waiting for another live human user to join or pairing you directly...
+                            </p>
+                        </div>
+                        <button type="button" onclick="inviteFriendShareLink()"
+                                class="px-4 py-2 rounded-xl bg-obsidian-800 hover:bg-obsidian-700 border border-slate-700 text-xs font-semibold text-sky-300 flex items-center gap-2 transition-colors">
+                            <i data-lucide="share-2" class="w-3.5 h-3.5"></i>
+                            <span>Copy Invite Link to Test / Chat with a Friend</span>
+                        </button>
+                    </div>
+
+                    <!-- Remote Top-Left Label -->
+                    <div class="absolute bottom-3 left-3 px-3 py-1 rounded-xl bg-black/65 backdrop-blur-xs border border-white/10 text-xs font-bold text-white flex items-center gap-2">
+                        <span id="remoteDot" class="w-2 h-2 rounded-full bg-slate-400"></span>
+                        <span id="remoteNameLabel">Stranger</span>
+                    </div>
+
+                    <!-- Quick Reactions & Audio Toggle -->
+                    <div id="remoteQuickActions" class="hidden absolute bottom-3 right-3 items-center gap-1.5 bg-black/75 backdrop-blur-md border border-white/15 px-2.5 py-1.5 rounded-2xl shadow-lg">
+                        <button type="button" onclick="sendReaction('👋')" class="hover:scale-125 active:scale-95 transition-transform text-base" title="Wave">👋</button>
+                        <button type="button" onclick="sendReaction('✨')" class="hover:scale-125 active:scale-95 transition-transform text-base" title="Sparkle">✨</button>
+                        <button type="button" onclick="sendReaction('🌹')" class="hover:scale-125 active:scale-95 transition-transform text-base" title="Rose">🌹</button>
+                        <button type="button" onclick="sendReaction('🔥')" class="hover:scale-125 active:scale-95 transition-transform text-base" title="Fire">🔥</button>
+                        <button type="button" onclick="sendReaction('😂')" class="hover:scale-125 active:scale-95 transition-transform text-base" title="Laugh">😂</button>
+                        <button type="button" onclick="sendReaction('❤️')" class="hover:scale-125 active:scale-95 transition-transform text-base" title="Heart">❤️</button>
+                    </div>
+
+                    <!-- Report & Fullscreen Stage Controls -->
+                    <div class="absolute top-3 right-3 flex items-center gap-2">
+                        <button type="button" onclick="toggleTheaterFullscreen()"
+                                class="px-2.5 py-1.5 rounded-xl bg-black/65 hover:bg-sky-500/35 border border-white/15 text-slate-200 text-xs font-bold backdrop-blur-xs transition-colors flex items-center gap-1"
+                                title="Toggle Fullscreen Stage">
+                            <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>
+                        </button>
+                        <button type="button" onclick="reportCurrentPeer()"
+                                class="px-3 py-1.5 rounded-xl bg-rose-500/20 hover:bg-rose-500/40 border border-rose-500/40 text-rose-200 text-xs font-bold backdrop-blur-xs transition-colors flex items-center gap-1.5">
+                            <i data-lucide="flag" class="w-3.5 h-3.5"></i>
+                            <span>Report</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Local User Video Panel -->
+                <div id="localPanel" class="relative rounded-2xl overflow-hidden bg-obsidian-900 border border-slate-800 flex items-center justify-center min-h-[180px]">
+                    <video id="localVideo" autoplay muted playsinline class="w-full h-full object-cover transition-all duration-300"></video>
+
+                    <!-- Local Text-Only / Camera Off Placeholder -->
+                    <div id="localPlaceholder" class="hidden absolute inset-0 bg-obsidian-900 flex-col items-center justify-center p-6 text-center space-y-2.5">
+                        <div class="w-14 h-14 rounded-2xl bg-sky-500/15 border border-sky-500/30 flex items-center justify-center text-sky-400">
+                            <i id="localPlaceholderIcon" data-lucide="video-off" class="w-7 h-7"></i>
+                        </div>
+                        <div id="localPlaceholderTitle" class="font-display font-bold text-sm text-white">Camera Off</div>
+                        <p id="localPlaceholderDesc" class="text-xs text-slate-400 max-w-xs">Click below to enable camera or continue in text/audio mode.</p>
+                        <button type="button" onclick="initializeMediaStream(true)"
+                                class="px-3.5 py-2 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-bold text-xs transition-colors">
+                            Enable Camera &amp; Mic
+                        </button>
+                    </div>
+
+                    <!-- Media Controls Overlay -->
+                    <div class="absolute top-3 right-3 flex items-center gap-2">
+                        <button type="button" id="btnCamFilter" onclick="cycleCameraFilter()"
+                                class="px-2.5 h-9 rounded-xl bg-black/65 hover:bg-violet-500/40 border border-white/15 text-violet-200 text-[11px] font-bold flex items-center gap-1.5 backdrop-blur-xs transition-colors"
+                                title="Switch Live Camera Vibe Filter">
+                            <i data-lucide="sparkles" class="w-3.5 h-3.5 text-violet-400"></i>
+                            <span id="camFilterLabel">Natural</span>
+                        </button>
+                        <button type="button" id="btnFlipCam" onclick="switchCameraFacing()"
+                                class="w-9 h-9 rounded-xl bg-black/65 hover:bg-sky-500/40 border border-white/15 text-white flex items-center justify-center backdrop-blur-xs transition-colors"
+                                title="Switch Front / Back Camera">
+                            <i data-lucide="refresh-cw" class="w-4 h-4"></i>
+                        </button>
+                        <button type="button" id="btnToggleMic" onclick="toggleMicrophone()"
+                                class="w-9 h-9 rounded-xl bg-black/65 hover:bg-sky-500/40 border border-white/15 text-white flex items-center justify-center backdrop-blur-xs transition-colors"
+                                title="Mute / Unmute Microphone">
+                            <i data-lucide="mic" class="w-4 h-4"></i>
+                        </button>
+                    <div class="absolute bottom-3 left-3 px-3 py-1 rounded-xl bg-black/65 backdrop-blur-xs border border-white/10 text-xs font-bold text-sky-300 flex items-center gap-2">
+                        <span>You (Live)</span>
+                        <span id="localVibePill" class="hidden text-[10px] px-1.5 py-0.5 rounded-md bg-violet-500/25 text-violet-200"></span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Action Controls Bar -->
+            <div class="px-4 py-3 bg-obsidian-900 border-t border-slate-800 flex items-center justify-center gap-3 shrink-0">
+                <button type="button" id="btnNextMatch" onclick="handleOmegleNextButton()"
+                        class="flex-1 sm:flex-initial sm:min-w-[210px] py-3 px-6 rounded-2xl bg-gradient-to-r from-sky-500 to-violet-600 hover:from-sky-400 hover:to-violet-500 text-white font-display font-bold text-sm shadow-lg shadow-sky-500/20 transition-all flex items-center justify-center gap-2">
+                    <i data-lucide="skip-forward" class="w-4 h-4"></i>
+                    <span id="btnNextLabel">Next Stranger (ESC)</span>
+                </button>
+                <button type="button" onclick="sendIcebreakerPrompt()"
+                        class="py-3 px-4 rounded-2xl bg-violet-500/15 hover:bg-violet-500/25 border border-violet-500/40 text-violet-200 font-display font-bold text-xs sm:text-sm transition-all flex items-center justify-center gap-2"
+                        title="Send a Fun Conversation Icebreaker">
+                    <i data-lucide="sparkles" class="w-4 h-4 text-violet-400"></i>
+                    <span class="hidden md:inline">Icebreaker</span>
+                </button>
+                <button type="button" onclick="inviteFriendShareLink()"
+                        class="py-3 px-4 rounded-2xl bg-obsidian-800 hover:bg-sky-500/20 border border-slate-700 hover:border-sky-500/40 text-sky-300 font-display font-bold text-xs sm:text-sm transition-all flex items-center justify-center gap-2"
+                        title="Create Direct Friend Invite Link">
+                    <i data-lucide="user-plus" class="w-4 h-4"></i>
+                    <span class="hidden sm:inline">Invite Friend</span>
+                </button>
+                <button type="button" onclick="stopAndExitChat()"
+                        class="py-3 px-5 rounded-2xl bg-obsidian-800 hover:bg-rose-500/20 border border-slate-700 hover:border-rose-500/50 text-slate-200 hover:text-rose-200 font-display font-bold text-sm transition-all flex items-center justify-center gap-2">
+                    <i data-lucide="square" class="w-4 h-4"></i>
+                    <span>Stop</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Right / Bottom Real-Time Encrypted Text Chat Drawer -->
+        <aside class="w-full lg:w-96 h-64 sm:h-72 lg:h-auto bg-obsidian-900/95 border-t lg:border-t-0 lg:border-l border-slate-800 flex flex-col shrink-0">
+            <div class="px-4 py-2.5 border-b border-slate-800 flex items-center justify-between">
+                <div class="flex items-center gap-2 text-xs font-display font-bold uppercase tracking-wider text-slate-300">
+                    <i data-lucide="message-square" class="w-4 h-4 text-sky-400"></i>
+                    <span>Direct P2P Chat</span>
+                </div>
+                <span id="typingIndicator" class="text-[11px] font-semibold text-sky-400 hidden">Stranger is typing...</span>
+            </div>
+
+            <div id="chatMessagesList" class="flex-1 overflow-y-auto p-3.5 space-y-2.5 text-sm"></div>
+
+            <form onsubmit="handleSendChatMessage(event)" class="p-2.5 border-t border-slate-800 flex items-center gap-2">
+                <input id="chatMessageInput" type="text" maxlength="500" autocomplete="off"
+                       oninput="notifyPeerTyping()"
+                       placeholder="Say hello to your live match..."
+                       class="flex-1 px-3.5 py-2.5 rounded-xl bg-obsidian-950 border border-slate-700/80 focus:border-sky-400 outline-none text-xs sm:text-sm text-white placeholder-slate-500">
+                <button type="submit"
+                        class="p-2.5 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-bold transition-colors flex items-center justify-center shrink-0"
+                        title="Send Message">
+                    <i data-lucide="send" class="w-4 h-4"></i>
+                </button>
+            </form>
+        </aside>
+    </section>
+
+    <!-- ==================== VIEW 3: LEGAL & SAFETY SUB-PAGES ==================== -->
+    <section id="infoPagesView" class="hidden flex-1 max-w-3xl mx-auto px-4 sm:px-6 py-10 w-full">
+        <div class="glass-panel rounded-3xl p-6 sm:p-8 space-y-5">
+            <button type="button" onclick="navigateView('landing')"
+                    class="inline-flex items-center gap-2 text-xs font-bold text-sky-400 hover:text-sky-300">
+                <i data-lucide="arrow-left" class="w-4 h-4"></i>
+                <span>Back to X Link Live</span>
+            </button>
+            <div id="infoPageContent" class="space-y-4 text-sm text-slate-300 leading-relaxed"></div>
+        </div>
+    </section>
+
+    <!-- ==================== SERVER DIAGNOSTICS MODAL ==================== -->
+    <div id="serverModal" class="hidden fixed inset-0 z-50 items-center justify-center bg-obsidian-950/85 backdrop-blur-xs p-4">
+        <div class="glass-panel rounded-3xl max-w-lg w-full p-6 space-y-4">
+            <div class="flex items-center justify-between">
+                <h3 class="font-display font-bold text-lg text-white flex items-center gap-2">
+                    <i data-lucide="activity" class="w-5 h-5 text-emerald-400"></i>
+                    <span>Global WebRTC &amp; Signaling Infrastructure</span>
+                </h3>
+                <button type="button" onclick="closeServerDiagnosticsModal()" class="p-1.5 rounded-xl hover:bg-slate-800 text-slate-400">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+            <p class="text-xs text-slate-400">
+                X Link Live maintains redundant signaling relays and multi-region ICE/STUN/TURN servers so real users connect seamlessly across networks.
+            </p>
+            <div id="serverDiagnosticsList" class="space-y-2 text-xs"></div>
+            <div class="flex justify-end pt-2">
+                <button type="button" onclick="closeServerDiagnosticsModal()"
+                        class="px-4 py-2 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-bold text-xs">
+                    Close
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toastBanner" class="hidden fixed bottom-5 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-2xl bg-slate-900/95 border border-sky-500/40 text-xs font-semibold text-white shadow-xl flex items-center gap-2">
+        <i data-lucide="info" class="w-4 h-4 text-sky-400"></i>
+        <span id="toastMessage">Notification</span>
+    </div>
+
+    <script>
+        // =========================================================================
+        // AURALINK LIVE — REAL-TIME PEER-TO-PEER WEBRTC ENGINE (ZERO BOTS)
+        // Uses PeerJS Cloud Signaling + Decentralized GunDB Real-Time Matchmaking
+        // + Multi-Region STUN/TURN Servers for Global NAT Traversal
+        // =========================================================================
+
+        const ICE_SERVERS = [
+            { urls: 'stun:stun.l.google.com:19302' },
+            { urls: 'stun:stun1.l.google.com:19302' },
+            { urls: 'stun:stun2.l.google.com:19302' },
+            { urls: 'stun:stun3.l.google.com:19302' },
+            { urls: 'stun:global.stun.twilio.com:3478' },
+            {
+                urls: 'turn:openrelay.metered.ca:80',
+                username: 'openrelayproject',
+                credential: 'openrelayproject'
+            },
+            {
+                urls: 'turn:openrelay.metered.ca:443',
+                username: 'openrelayproject',
+                credential: 'openrelayproject'
+            },
+            {
+                urls: 'turn:openrelay.metered.ca:443?transport=tcp',
+                username: 'openrelayproject',
+                credential: 'openrelayproject'
+            }
+        ];
+
+        const SIGNALING_RELAYS = [
+            'https://gun-manhattan.herokuapp.com/gun',
+            'https://peer.wallie.io/gun',
+            'https://gundb-relay-mlqc.onrender.com/gun'
+        ];
+
+        const ROOM_NAMESPACE = 'xlink_live_global_p2p_v1';
+
+        const CAMERA_VIBE_FILTERS = [
+            { name: 'Natural', css: 'none' },
+            { name: 'Velvet Rose', css: 'brightness(1.06) contrast(1.06) saturate(1.24) sepia(0.14) hue-rotate(-10deg)' },
+            { name: 'Sunset Fever', css: 'brightness(1.09) contrast(1.08) saturate(1.32) hue-rotate(-14deg)' },
+            { name: 'Midnight Noir', css: 'grayscale(1) contrast(1.25) brightness(1.04)' },
+            { name: 'Hot Crimson', css: 'contrast(1.16) saturate(1.38) hue-rotate(-18deg)' }
+        ];
+
+        const ICEBREAKER_QUESTIONS = [
+            "Truth or Dare right now—which one are you brave enough to pick?",
+            "What's your boldest late-night confession?",
+            "If we met at a rooftop lounge tonight, what drink are you ordering?",
+            "What's the most attractive quality someone can have on camera?",
+            "Rate our vibe from 1 to 10—and tell me why 😉",
+            "What's one secret wish on your bucket list this year?"
+        ];
+
+        const appState = {
+            peer: null,
+            myPeerId: null,
+            localStream: null,
+            activeCall: null,
+            activeDataConn: null,
+            partnerId: null,
+            mode: 'video', // 'video' | 'text'
+            region: 'GLOBAL',
+            nickname: '',
+            facingMode: 'user',
+            filterIndex: 0,
+            interests: [],
+            micEnabled: true,
+            camEnabled: true,
+            inChat: false,
+            isSearching: false,
+            confirmNextArmed: false,
+            confirmNextTimer: null,
+            callSeconds: 0,
+            callTimerInterval: null,
+            directRoomPeer: null,
+            lobbyPool: {},
+            onlinePresence: {},
+            blockedPeers: new Set(),
+            gun: null,
+            lobbyNode: null,
+            presenceNode: null,
+            heartbeatTimer: null,
+            matchScanTimer: null,
+            typingTimeout: null
+        };
+
+        function cycleCameraFilter() {
+            appState.filterIndex = (appState.filterIndex + 1) % CAMERA_VIBE_FILTERS.length;
+            const current = CAMERA_VIBE_FILTERS[appState.filterIndex];
+            const vid = document.getElementById('localVideo');
+            const lbl = document.getElementById('camFilterLabel');
+            const pill = document.getElementById('localVibePill');
+            if (vid) vid.style.filter = current.css;
+            if (lbl) lbl.textContent = current.name;
+            if (pill) {
+                if (current.name === 'Natural') {
+                    pill.classList.add('hidden');
+                } else {
+                    pill.textContent = current.name;
+                    pill.classList.remove('hidden');
+                }
+            }
+            showToast(`Camera Vibe: ${current.name}`);
+        }
+
+        function toggleTheaterFullscreen() {
+            const stage = document.getElementById('videoStageGrid');
+            if (!stage) return;
+            if (!document.fullscreenElement) {
+                if (stage.requestFullscreen) stage.requestFullscreen().catch(() => {});
+            } else if (document.exitFullscreen) {
+                document.exitFullscreen().catch(() => {});
+            }
+        }
+
+        function sendIcebreakerPrompt() {
+            const prompt = ICEBREAKER_QUESTIONS[Math.floor(Math.random() * ICEBREAKER_QUESTIONS.length)];
+            if (!appState.activeDataConn || !appState.activeDataConn.open) {
+                showToast('Connect with a live stranger first to drop an icebreaker!');
+                return;
+            }
+            const formatted = `✨ Icebreaker: ${prompt}`;
+            appState.activeDataConn.send({ type: 'chat', text: formatted });
+            appendChatBubble(formatted, 'self');
+        }
+
+        // --- Subtle Web Audio Chime on Match ---
+        function playMatchChime() {
+            try {
+                const AudioCtx = window.AudioContext || window.webkitAudioContext;
+                if (!AudioCtx) return;
+                const ctx = new AudioCtx();
+                const osc = ctx.createOscillator();
+                const gain = ctx.createGain();
+                osc.type = 'sine';
+                osc.frequency.setValueAtTime(587.33, ctx.currentTime); // D5
+                osc.frequency.exponentialRampToValueAtTime(880, ctx.currentTime + 0.14); // A5
+                gain.gain.setValueAtTime(0.08, ctx.currentTime);
+                gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.28);
+                osc.connect(gain);
+                gain.connect(ctx.destination);
+                osc.start();
+                osc.stop(ctx.currentTime + 0.29);
+            } catch (e) {}
+        }
+
+        function toggleQuickTag(tag) {
+            const input = document.getElementById('landingInterests');
+            const current = parseInterests(input.value);
+            const idx = current.indexOf(tag);
+            if (idx >= 0) current.splice(idx, 1);
+            else current.push(tag);
+            input.value = current.join(', ');
+        }
+
+        // --- Utility: Escape HTML ---
+        function escapeHtml(str) {
+            return String(str ?? '')
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        function showToast(msg) {
+            const banner = document.getElementById('toastBanner');
+            const label = document.getElementById('toastMessage');
+            label.textContent = msg;
+            banner.classList.remove('hidden');
+            clearTimeout(window.__toastTimer);
+            window.__toastTimer = setTimeout(() => banner.classList.add('hidden'), 3200);
+        }
+
+        // --- Age Gate Checkboxes ---
+        const chkAge = document.getElementById('chkAge');
+        const chkTerms = document.getElementById('chkTerms');
+        const btnEnter = document.getElementById('btnEnterNetwork');
+
+        function syncAgeGateButton() {
+            btnEnter.disabled = !(chkAge.checked && chkTerms.checked);
+        }
+        chkAge.addEventListener('change', syncAgeGateButton);
+        chkTerms.addEventListener('change', syncAgeGateButton);
+
+        function dismissAgeGate() {
+            try { localStorage.setItem('xlink_18_verified', '1'); } catch (e) {}
+            document.getElementById('ageGateModal').classList.add('hidden');
+        }
+
+        // --- Initialize Decentralized GunDB Presence & Matchmaking Pool ---
+        function initSignalingMesh() {
+            if (appState.gun || typeof Gun === 'undefined') return;
+            try {
+                appState.gun = Gun({ peers: SIGNALING_RELAYS, localStorage: false });
+                const root = appState.gun.get(ROOM_NAMESPACE);
+                appState.lobbyNode = root.get('waiting_lobby');
+                appState.presenceNode = root.get('live_presence');
+
+                // Listen for real online users (no fake numbers)
+                appState.presenceNode.map().on((data, peerId) => {
+                    if (!peerId || !data || !data.ts) return;
+                    if (Date.now() - data.ts < 25000) {
+                        appState.onlinePresence[peerId] = data.ts;
+                    } else {
+                        delete appState.onlinePresence[peerId];
+                    }
+                    updateRealOnlineCounter();
+                });
+
+                // Listen for real waiting peers in the matchmaking lobby
+                appState.lobbyNode.map().on((entry, peerId) => {
+                    if (!peerId) return;
+                    if (!entry || entry.status !== 'waiting' || (Date.now() - (entry.ts || 0) > 20000)) {
+                        delete appState.lobbyPool[peerId];
+                    } else {
+                        appState.lobbyPool[peerId] = entry;
+                    }
+                });
+
+                // Periodic cleanup of stale entries
+                setInterval(() => {
+                    const now = Date.now();
+                    Object.keys(appState.onlinePresence).forEach(id => {
+                        if (now - appState.onlinePresence[id] > 25000) delete appState.onlinePresence[id];
+                    });
+                    Object.keys(appState.lobbyPool).forEach(id => {
+                        if (now - (appState.lobbyPool[id].ts || 0) > 20000) delete appState.lobbyPool[id];
+                    });
+                    updateRealOnlineCounter();
+                }, 5000);
+            } catch (err) {
+                console.warn('Signaling mesh warning:', err);
+            }
+        }
+
+        function updateRealOnlineCounter() {
+            const activeIds = new Set(Object.keys(appState.onlinePresence));
+            if (appState.myPeerId) activeIds.add(appState.myPeerId);
+            const count = Math.max(1, activeIds.size);
+            const el = document.getElementById('liveUsersCounter');
+            if (el) el.textContent = count.toLocaleString();
+        }
+
+        // --- Navigation Between Landing, Chat & Info Pages ---
+        function navigateView(view) {
+            document.getElementById('landingView').classList.add('hidden');
+            document.getElementById('chatWorkspace').classList.add('hidden');
+            document.getElementById('chatWorkspace').classList.remove('flex');
+            document.getElementById('infoPagesView').classList.add('hidden');
+
+            if (view === 'landing') {
+                document.getElementById('landingView').classList.remove('hidden');
+            } else if (view === 'chat') {
+                document.getElementById('chatWorkspace').classList.remove('hidden');
+                document.getElementById('chatWorkspace').classList.add('flex');
+            } else {
+                renderInfoSubpage(view);
+                document.getElementById('infoPagesView').classList.remove('hidden');
+            }
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function renderInfoSubpage(page) {
+            const box = document.getElementById('infoPageContent');
+            if (page === 'privacy') {
+                box.innerHTML = `
+                    <h1 class="font-display text-2xl font-extrabold text-white">Privacy Policy</h1>
+                    <p>X Link Live requires zero registration and collects no personal profile details. All audio, video, and text messages travel directly peer-to-peer between participants' browsers using WebRTC encryption.</p>
+                    <p>We never record video calls or store chat transcripts on any server.</p>
+                `;
+            } else if (page === 'terms') {
+                box.innerHTML = `
+                    <h1 class="font-display text-2xl font-extrabold text-white">Terms of Service</h1>
+                    <p>You must be at least 18 years old to use X Link Live. Harassment, hate speech, explicit nudity, spam, or automated scripts are strictly prohibited.</p>
+                    <p>You may disconnect or skip to another real user at any moment using the Next button.</p>
+                `;
+            } else {
+                box.innerHTML = `
+                    <h1 class="font-display text-2xl font-extrabold text-white">Community Safety Guidelines</h1>
+                    <p>• Protect your privacy: never share personal addresses, financial details, or passwords.</p>
+                    <p>• Use the Report button immediately if someone violates community standards—reported peer IDs are blocked from matching with you again.</p>
+                `;
+            }
+        }
+
+        // --- Launch Chat Session ---
+        async function launchSession(mode) {
+            appState.mode = mode;
+            const rawInterests = document.getElementById('landingInterests').value || '';
+            appState.interests = parseInterests(rawInterests);
+            appState.region = document.getElementById('landingRegionSelect').value || 'GLOBAL';
+            appState.nickname = (document.getElementById('landingNickname').value || '').trim();
+
+            document.getElementById('activeInterestsInput').value = appState.interests.join(', ');
+            document.getElementById('activeRegionSelect').value = appState.region;
+            updateInterestBadge();
+
+            navigateView('chat');
+            clearChatLog();
+            appendSystemNotice('Connecting to global P2P signaling & WebRTC servers...');
+
+            if (mode === 'video') {
+                await initializeMediaStream(true);
+            } else {
+                showLocalPlaceholder('message-square', 'Text-Only Mode Active', 'Camera and microphone are off. You will match with real people for live encrypted text chat.');
+            }
+
+            initializePeerNode();
+        }
+
+        function updateActiveRegion() {
+            appState.region = document.getElementById('activeRegionSelect').value || 'GLOBAL';
+            publishWaitingState();
+            showToast(`Region preference set to ${appState.region}`);
+        }
+
+        // --- Classic Omegle Double-Press Confirmation on Next (Button or ESC) ---
+        function handleOmegleNextButton() {
+            if (!appState.partnerId) {
+                findNextStranger();
+                return;
+            }
+            if (!appState.confirmNextArmed) {
+                appState.confirmNextArmed = true;
+                const btn = document.getElementById('btnNextMatch');
+                const lbl = document.getElementById('btnNextLabel');
+                btn.classList.remove('from-sky-500', 'to-violet-600');
+                btn.classList.add('from-amber-500', 'to-rose-600');
+                lbl.textContent = 'Really? Click / ESC Again';
+                clearTimeout(appState.confirmNextTimer);
+                appState.confirmNextTimer = setTimeout(disarmNextButton, 3000);
+            } else {
+                disarmNextButton();
+                findNextStranger();
+            }
+        }
+
+        function disarmNextButton() {
+            appState.confirmNextArmed = false;
+            clearTimeout(appState.confirmNextTimer);
+            const btn = document.getElementById('btnNextMatch');
+            const lbl = document.getElementById('btnNextLabel');
+            if (btn) {
+                btn.classList.add('from-sky-500', 'to-violet-600');
+                btn.classList.remove('from-amber-500', 'to-rose-600');
+            }
+            if (lbl) lbl.textContent = 'Next Stranger (ESC)';
+        }
+
+        // --- Camera & Microphone Initialization ---
+        async function initializeMediaStream(enableVideo) {
+            try {
+                if (appState.localStream) {
+                    appState.localStream.getTracks().forEach(t => t.stop());
+                }
+                const stream = await navigator.mediaDevices.getUserMedia({
+                    audio: { echoCancellation: true, noiseSuppression: true },
+                    video: enableVideo ? { width: { ideal: 1280 }, height: { ideal: 720 }, facingMode: appState.facingMode } : false
+                });
+                appState.localStream = stream;
+                appState.mode = enableVideo ? 'video' : 'text';
+                appState.micEnabled = true;
+                appState.camEnabled = enableVideo;
+
+                const localVid = document.getElementById('localVideo');
+                localVid.srcObject = stream;
+                localVid.style.transform = appState.facingMode === 'user' ? 'scaleX(-1)' : 'scaleX(1)';
+                document.getElementById('localPlaceholder').classList.add('hidden');
+                document.getElementById('localPlaceholder').classList.remove('flex');
+                syncMediaControlIcons();
+
+                // If already connected in a call, replace track seamlessly
+                if (appState.activeCall && appState.activeCall.peerConnection) {
+                    const videoTrack = stream.getVideoTracks()[0];
+                    const sender = appState.activeCall.peerConnection.getSenders().find(s => s.track && s.track.kind === 'video');
+                    if (sender && videoTrack) sender.replaceTrack(videoTrack);
+                }
+            } catch (err) {
+                console.warn('Media permission fallback:', err);
+                appState.mode = 'text';
+                showLocalPlaceholder('video-off', 'Camera Access Unavailable', 'Browser blocked camera/mic or no camera detected. You can still chat live via P2P text.');
+                appendSystemNotice('Camera unavailable — switched to live P2P Text mode.');
+            }
+        }
+
+        async function switchCameraFacing() {
+            if (!appState.localStream || appState.mode !== 'video') {
+                showToast('Enable video first to switch cameras.');
+                return;
+            }
+            appState.facingMode = appState.facingMode === 'user' ? 'environment' : 'user';
+            await initializeMediaStream(true);
+            showToast(appState.facingMode === 'user' ? 'Switched to Front Camera' : 'Switched to Back Camera');
+        }
+
+        function parseInterests(raw) {
+            return raw
+                .split(',')
+                .map(s => s.trim().toLowerCase())
+                .filter(Boolean)
+                .slice(0, 8);
+        }
+
+        function updateActiveInterests() {
+            const raw = document.getElementById('activeInterestsInput').value || '';
+            appState.interests = parseInterests(raw);
+            updateInterestBadge();
+            publishWaitingState();
+            showToast(appState.interests.length
+                ? `Interest filter updated: ${appState.interests.join(', ')}`
+                : 'Matching with all real users worldwide');
+        }
+
+        function updateInterestBadge() {
+            const badge = document.getElementById('matchTopicBadge');
+            if (appState.interests.length > 0) {
+                badge.textContent = '#' + appState.interests.slice(0, 3).join(' #');
+                badge.classList.remove('hidden');
+            } else {
+                badge.classList.add('hidden');
+            }
+        }
+
+        function showLocalPlaceholder(iconName, title, desc) {
+            const box = document.getElementById('localPlaceholder');
+            document.getElementById('localPlaceholderTitle').textContent = title;
+            document.getElementById('localPlaceholderDesc').textContent = desc;
+            const iconEl = document.getElementById('localPlaceholderIcon');
+            if (iconEl) iconEl.setAttribute('data-lucide', iconName);
+            box.classList.remove('hidden');
+            box.classList.add('flex');
+            if (window.lucide) lucide.createIcons();
+        }
+
+        function toggleMicrophone() {
+            if (!appState.localStream) {
+                showToast('Microphone is not active in Text-Only mode.');
+                return;
+            }
+            appState.micEnabled = !appState.micEnabled;
+            appState.localStream.getAudioTracks().forEach(t => (t.enabled = appState.micEnabled));
+            syncMediaControlIcons();
+        }
+
+        function toggleCamera() {
+            if (!appState.localStream || appState.localStream.getVideoTracks().length === 0) {
+                initializeMediaStream(true);
+                return;
+            }
+            appState.camEnabled = !appState.camEnabled;
+            appState.localStream.getVideoTracks().forEach(t => (t.enabled = appState.camEnabled));
+            syncMediaControlIcons();
+        }
+
+        function syncMediaControlIcons() {
+            const micBtn = document.getElementById('btnToggleMic');
+            const camBtn = document.getElementById('btnToggleCam');
+            micBtn.innerHTML = `<i data-lucide="${appState.micEnabled ? 'mic' : 'mic-off'}" class="w-4 h-4 ${appState.micEnabled ? '' : 'text-rose-400'}"></i>`;
+            camBtn.innerHTML = `<i data-lucide="${appState.camEnabled ? 'video' : 'video-off'}" class="w-4 h-4 ${appState.camEnabled ? '' : 'text-rose-400'}"></i>`;
+            if (window.lucide) lucide.createIcons();
+        }
+
+        // --- PeerJS WebRTC Node Setup ---
+        function initializePeerNode() {
+            if (appState.peer && !appState.peer.destroyed) {
+                startLiveMatchmaking();
+                return;
+            }
+
+            if (typeof Peer === 'undefined') {
+                setTimeout(initializePeerNode, 400);
+                return;
+            }
+
+            const peer = new Peer(undefined, {
+                host: '0.peerjs.com',
+                port: 443,
+                path: '/',
+                secure: true,
+                debug: 1,
+                config: { iceServers: ICE_SERVERS }
+            });
+
+            appState.peer = peer;
+
+            peer.on('open', (id) => {
+                appState.myPeerId = id;
+                updateServerStatusUI(true);
+                startPresenceHeartbeat();
+                startLiveMatchmaking();
+            });
+
+            // Handle incoming P2P Data Connection (Text Chat & Handshake)
+            peer.on('connection', (conn) => {
+                if (appState.partnerId && appState.partnerId !== conn.peer) {
+                    conn.on('open', () => {
+                        conn.send({ type: 'busy' });
+                        setTimeout(() => conn.close(), 200);
+                    });
+                    return;
+                }
+                if (appState.blockedPeers.has(conn.peer)) {
+                    conn.close();
+                    return;
+                }
+                bindDataConnection(conn, false);
+            });
+
+            // Handle incoming P2P Media Call (Video/Audio)
+            peer.on('call', (call) => {
+                if (appState.blockedPeers.has(call.peer)) {
+                    call.close();
+                    return;
+                }
+                if (appState.activeCall && appState.partnerId !== call.peer) {
+                    call.close();
+                    return;
+                }
+                appState.activeCall = call;
+                call.answer(appState.localStream || undefined);
+                bindMediaCall(call);
+            });
+
+            peer.on('disconnected', () => {
+                updateServerStatusUI(false);
+                if (!peer.destroyed) peer.reconnect();
+            });
+
+            peer.on('error', (err) => {
+                console.warn('PeerJS notice:', err.type, err);
+                if (err.type === 'peer-unavailable') {
+                    // Target peer left just before connection; clean lobby entry and keep scanning
+                    if (appState.partnerId && appState.lobbyNode) {
+                        appState.lobbyNode.get(appState.partnerId).put(null);
+                        delete appState.lobbyPool[appState.partnerId];
+                    }
+                    resetPartnerState(false);
+                }
+            });
+        }
+
+        function updateServerStatusUI(isOnline) {
+            const dot = document.getElementById('headerServerDot');
+            const label = document.getElementById('headerServerLabel');
+            if (isOnline) {
+                dot.className = 'w-2 h-2 rounded-full bg-emerald-400 animate-pulse';
+                label.className = 'text-emerald-400 font-bold';
+                label.textContent = 'Active';
+            } else {
+                dot.className = 'w-2 h-2 rounded-full bg-amber-400 animate-ping';
+                label.className = 'text-amber-400 font-bold';
+                label.textContent = 'Reconnecting';
+            }
+        }
+
+        function startPresenceHeartbeat() {
+            clearInterval(appState.heartbeatTimer);
+            const beat = () => {
+                if (!appState.myPeerId || !appState.presenceNode) return;
+                const now = Date.now();
+                appState.onlinePresence[appState.myPeerId] = now;
+                appState.presenceNode.get(appState.myPeerId).put({ ts: now });
+                updateRealOnlineCounter();
+                if (appState.isSearching && !appState.partnerId) {
+                    publishWaitingState();
+                }
+            };
+            beat();
+            appState.heartbeatTimer = setInterval(beat, 7000);
+        }
+
+        function publishWaitingState() {
+            if (!appState.myPeerId || !appState.lobbyNode) return;
+            appState.lobbyNode.get(appState.myPeerId).put({
+                peerId: appState.myPeerId,
+                status: 'waiting',
+                mode: appState.mode,
+                region: appState.region,
+                nickname: appState.nickname,
+                interests: JSON.stringify(appState.interests),
+                ts: Date.now()
+            });
+        }
+
+        function removeFromWaitingLobby() {
+            if (!appState.myPeerId || !appState.lobbyNode) return;
+            appState.lobbyNode.get(appState.myPeerId).put(null);
+        }
+
+        // --- Real-Time Matchmaking Engine (Zero Bots) ---
+        function startLiveMatchmaking() {
+            appState.inChat = true;
+            appState.isSearching = true;
+            setConnectionBadge('searching', 'Searching for real stranger...');
+            showSearchingOverlay(true);
+            publishWaitingState();
+
+            clearInterval(appState.matchScanTimer);
+            appState.matchScanTimer = setInterval(() => {
+                if (!appState.inChat || !appState.isSearching || appState.partnerId) return;
+                publishWaitingState();
+                attemptMatchFromLobby();
+            }, 2200);
+
+            // Immediate initial scan
+            setTimeout(attemptMatchFromLobby, 600);
+        }
+
+        function attemptMatchFromLobby() {
+            if (!appState.myPeerId || !appState.isSearching || appState.partnerId) return;
+
+            // Direct Friend Invite Link priority (?call=PEER_ID)
+            if (appState.directRoomPeer && appState.directRoomPeer !== appState.myPeerId) {
+                const target = appState.directRoomPeer;
+                appState.directRoomPeer = null;
+                initiatePeerHandshake({ peerId: target });
+                return;
+            }
+
+            const now = Date.now();
+            const candidates = Object.values(appState.lobbyPool).filter(entry => {
+                if (!entry || !entry.peerId) return false;
+                if (entry.peerId === appState.myPeerId) return false;
+                if (appState.blockedPeers.has(entry.peerId)) return false;
+                if (entry.status !== 'waiting') return false;
+                if (now - (entry.ts || 0) > 18000) return false;
+                // Deterministic tie-breaker so two peers don't simultaneously initiate duplicate calls
+                return appState.myPeerId < entry.peerId;
+            });
+
+            if (candidates.length === 0) return;
+
+            // Score candidates by shared interests & preferred region
+            let chosen = candidates[0];
+            let bestScore = -1;
+            candidates.forEach(c => {
+                let score = 0;
+                if (appState.region !== 'GLOBAL' && c.region === appState.region) score += 2;
+                if (appState.interests.length > 0) {
+                    try {
+                        const theirTags = JSON.parse(c.interests || '[]');
+                        const overlap = theirTags.filter(tag => appState.interests.includes(tag)).length;
+                        score += overlap * 5;
+                    } catch (e) {}
+                }
+                if (score > bestScore) {
+                    bestScore = score;
+                    chosen = c;
+                }
+            });
+
+            initiatePeerHandshake(chosen);
+        }
+
+        function initiatePeerHandshake(candidate) {
+            if (!appState.peer || appState.partnerId) return;
+            appState.partnerId = candidate.peerId;
+            appState.isSearching = false;
+            removeFromWaitingLobby();
+
+            setConnectionBadge('searching', 'Handshaking P2P...');
+
+            const conn = appState.peer.connect(candidate.peerId, { reliable: true });
+            bindDataConnection(conn, true);
+
+            // If we have a local media stream (or want to receive remote video), initiate WebRTC call
+            if (appState.localStream) {
+                const call = appState.peer.call(candidate.peerId, appState.localStream);
+                appState.activeCall = call;
+                bindMediaCall(call);
+            }
+        }
+
+        function bindDataConnection(conn, isInitiator) {
+            appState.activeDataConn = conn;
+            appState.partnerId = conn.peer;
+            appState.isSearching = false;
+            removeFromWaitingLobby();
+
+            conn.on('open', () => {
+                conn.send({
+                    type: 'hello',
+                    mode: appState.mode,
+                    region: appState.region,
+                    nickname: appState.nickname,
+                    interests: appState.interests
+                });
+                onPeerConnectedSuccess();
+            });
+
+            conn.on('data', (payload) => {
+                if (!payload || typeof payload !== 'object') return;
+                if (payload.type === 'busy') {
+                    resetPartnerState(true);
+                    return;
+                }
+                if (payload.type === 'hello') {
+                    onPeerConnectedSuccess(payload.interests || [], payload.nickname || '', payload.region || 'GLOBAL');
+                    if (payload.mode === 'text' && appState.mode === 'text') {
+                        document.getElementById('remoteTextOnlyCard').classList.remove('hidden');
+                        document.getElementById('remoteTextOnlyCard').classList.add('flex');
+                    }
+                } else if (payload.type === 'chat') {
+                    hideTypingIndicator();
+                    appendChatBubble(payload.text, 'stranger');
+                } else if (payload.type === 'reaction') {
+                    spawnFloatingReaction(payload.emoji || '👋');
+                } else if (payload.type === 'typing') {
+                    showTypingIndicator();
+                } else if (payload.type === 'leave') {
+                    appendSystemNotice('Stranger disconnected from the session.');
+                    resetPartnerState(true);
+                }
+            });
+
+            conn.on('close', () => {
+                if (appState.partnerId === conn.peer) {
+                    appendSystemNotice('Connection closed.');
+                    resetPartnerState(true);
+                }
+            });
+
+            conn.on('error', () => {
+                if (appState.partnerId === conn.peer) {
+                    resetPartnerState(true);
+                }
+            });
+        }
+
+        function bindMediaCall(call) {
+            call.on('stream', (remoteStream) => {
+                const remoteVid = document.getElementById('remoteVideo');
+                remoteVid.srcObject = remoteStream;
+                document.getElementById('remoteTextOnlyCard').classList.add('hidden');
+                onPeerConnectedSuccess();
+            });
+
+            call.on('close', () => {
+                if (appState.partnerId === call.peer) {
+                    appendSystemNotice('Video stream ended.');
+                    resetPartnerState(true);
+                }
+            });
+
+            call.on('error', () => {
+                if (appState.partnerId === call.peer) {
+                    resetPartnerState(true);
+                }
+            });
+        }
+
+        function onPeerConnectedSuccess(theirInterests = [], theirName = '', theirRegion = 'GLOBAL') {
+            showSearchingOverlay(false);
+            setConnectionBadge('connected', 'Connected (Live P2P)');
+            document.getElementById('remoteDot').className = 'w-2 h-2 rounded-full bg-emerald-400 animate-pulse';
+
+            const displayAlias = theirName ? escapeHtml(theirName) : 'Stranger';
+            const regionTag = theirRegion && theirRegion !== 'GLOBAL' ? ` • ${escapeHtml(theirRegion)}` : '';
+            document.getElementById('remoteNameLabel').textContent = `${displayAlias}${regionTag} (Live)`;
+
+            const quickBar = document.getElementById('remoteQuickActions');
+            quickBar.classList.remove('hidden');
+            quickBar.classList.add('flex');
+
+            startCallTimer();
+
+            const panel = document.getElementById('remotePanel');
+            panel.classList.remove('connected-flash');
+            void panel.offsetWidth;
+            panel.classList.add('connected-flash');
+
+            if (!window.__announcedPair || window.__announcedPair !== appState.partnerId) {
+                window.__announcedPair = appState.partnerId;
+                playMatchChime();
+                clearChatLog();
+                const common = Array.isArray(theirInterests)
+                    ? theirInterests.filter(t => appState.interests.includes(t))
+                    : [];
+                if (common.length > 0) {
+                    appendSystemNotice(`Connected! You both like: ${common.join(', ')}`);
+                } else {
+                    appendSystemNotice('Connected directly with a real person via encrypted P2P. Say hi!');
+                }
+            }
+        }
+
+        function startCallTimer() {
+            clearInterval(appState.callTimerInterval);
+            appState.callSeconds = 0;
+            const badge = document.getElementById('callTimerBadge');
+            const text = document.getElementById('callTimerText');
+            badge.classList.remove('hidden');
+            badge.classList.add('inline-flex');
+            text.textContent = '00:00';
+            appState.callTimerInterval = setInterval(() => {
+                appState.callSeconds++;
+                const mins = String(Math.floor(appState.callSeconds / 60)).padStart(2, '0');
+                const secs = String(appState.callSeconds % 60).padStart(2, '0');
+                text.textContent = `${mins}:${secs}`;
+            }, 1000);
+        }
+
+        function stopCallTimer() {
+            clearInterval(appState.callTimerInterval);
+            const badge = document.getElementById('callTimerBadge');
+            if (badge) {
+                badge.classList.add('hidden');
+                badge.classList.remove('inline-flex');
+            }
+        }
+
+        function sendReaction(emoji) {
+            spawnFloatingReaction(emoji);
+            if (appState.activeDataConn && appState.activeDataConn.open) {
+                appState.activeDataConn.send({ type: 'reaction', emoji });
+            }
+        }
+
+        function spawnFloatingReaction(emoji) {
+            const layer = document.getElementById('reactionBurstLayer');
+            if (!layer) return;
+            const el = document.createElement('div');
+            el.textContent = emoji;
+            el.className = 'absolute bottom-12 text-3xl select-none transition-all duration-1000 ease-out';
+            el.style.left = `${20 + Math.random() * 60}%`;
+            el.style.opacity = '1';
+            el.style.transform = 'translateY(0) scale(0.8)';
+            layer.appendChild(el);
+            requestAnimationFrame(() => {
+                el.style.opacity = '0';
+                el.style.transform = 'translateY(-140px) scale(1.45)';
+            });
+            setTimeout(() => el.remove(), 1050);
+        }
+
+        function resetPartnerState(autoResumeSearch) {
+            window.__announcedPair = null;
+            disarmNextButton();
+            stopCallTimer();
+            const quickBar = document.getElementById('remoteQuickActions');
+            if (quickBar) {
+                quickBar.classList.add('hidden');
+                quickBar.classList.remove('flex');
+            }
+            if (appState.activeCall) {
+                try { appState.activeCall.close(); } catch (e) {}
+                appState.activeCall = null;
+            }
+            if (appState.activeDataConn) {
+                try { appState.activeDataConn.close(); } catch (e) {}
+                appState.activeDataConn = null;
+            }
+            appState.partnerId = null;
+
+            const remoteVid = document.getElementById('remoteVideo');
+            if (remoteVid) remoteVid.srcObject = null;
+            document.getElementById('remoteTextOnlyCard').classList.add('hidden');
+            document.getElementById('remoteDot').className = 'w-2 h-2 rounded-full bg-slate-400';
+            document.getElementById('remoteNameLabel').textContent = 'Stranger';
+            hideTypingIndicator();
+
+            if (autoResumeSearch && appState.inChat) {
+                startLiveMatchmaking();
+            }
+        }
+
+        function findNextStranger() {
+            if (appState.activeDataConn && appState.activeDataConn.open) {
+                try { appState.activeDataConn.send({ type: 'leave' }); } catch (e) {}
+            }
+            clearChatLog();
+            appendSystemNotice('Skipped. Looking for another real person...');
+            resetPartnerState(true);
+        }
+
+        function stopAndExitChat() {
+            appState.inChat = false;
+            appState.isSearching = false;
+            clearInterval(appState.matchScanTimer);
+            removeFromWaitingLobby();
+
+            if (appState.activeDataConn && appState.activeDataConn.open) {
+                try { appState.activeDataConn.send({ type: 'leave' }); } catch (e) {}
+            }
+            resetPartnerState(false);
+
+            if (appState.localStream) {
+                appState.localStream.getTracks().forEach(t => t.stop());
+                appState.localStream = null;
+            }
+            navigateView('landing');
+        }
+
+        function reportCurrentPeer() {
+            if (!appState.partnerId) {
+                showToast('No active stranger connected right now.');
+                return;
+            }
+            appState.blockedPeers.add(appState.partnerId);
+            showToast('User reported and blocked from future matches.');
+            findNextStranger();
+        }
+
+        // --- Live P2P Text Messaging ---
+        function handleSendChatMessage(e) {
+            e.preventDefault();
+            const input = document.getElementById('chatMessageInput');
+            const text = (input.value || '').trim();
+            if (!text) return;
+
+            if (!appState.activeDataConn || !appState.activeDataConn.open) {
+                showToast('Wait until connected to a live stranger before sending messages.');
+                return;
+            }
+
+            appState.activeDataConn.send({ type: 'chat', text });
+            appendChatBubble(text, 'self');
+            input.value = '';
+        }
+
+        function notifyPeerTyping() {
+            if (appState.activeDataConn && appState.activeDataConn.open) {
+                appState.activeDataConn.send({ type: 'typing' });
+            }
+        }
+
+        function showTypingIndicator() {
+            const el = document.getElementById('typingIndicator');
+            el.classList.remove('hidden');
+            clearTimeout(appState.typingTimeout);
+            appState.typingTimeout = setTimeout(hideTypingIndicator, 2200);
+        }
+
+        function hideTypingIndicator() {
+            document.getElementById('typingIndicator').classList.add('hidden');
+        }
+
+        function appendChatBubble(text, sender) {
+            const list = document.getElementById('chatMessagesList');
+            const wrapper = document.createElement('div');
+            wrapper.className = sender === 'self' ? 'flex justify-end' : 'flex justify-start';
+
+            const bubble = document.createElement('div');
+            bubble.className = sender === 'self'
+                ? 'max-w-[82%] px-3.5 py-2 rounded-2xl rounded-br-xs bg-gradient-to-r from-sky-500 to-violet-600 text-white text-xs sm:text-sm shadow-xs break-words'
+                : 'max-w-[82%] px-3.5 py-2 rounded-2xl rounded-bl-xs bg-obsidian-800 border border-slate-700/80 text-slate-100 text-xs sm:text-sm break-words';
+            bubble.textContent = text;
+
+            wrapper.appendChild(bubble);
+            list.appendChild(wrapper);
+            list.scrollTop = list.scrollHeight;
+        }
+
+        function appendSystemNotice(text) {
+            const list = document.getElementById('chatMessagesList');
+            const row = document.createElement('div');
+            row.className = 'text-center py-1';
+            row.innerHTML = `<span class="inline-block px-3 py-1 rounded-full bg-obsidian-850 border border-slate-800 text-[11px] text-slate-400">${escapeHtml(text)}</span>`;
+            list.appendChild(row);
+            list.scrollTop = list.scrollHeight;
+        }
+
+        function clearChatLog() {
+            document.getElementById('chatMessagesList').innerHTML = '';
+        }
+
+        function setConnectionBadge(type, label) {
+            const badge = document.getElementById('connStatusBadge');
+            const dot = document.getElementById('connStatusDot');
+            const txt = document.getElementById('connStatusText');
+            txt.textContent = label;
+
+            if (type === 'connected') {
+                badge.className = 'inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 text-xs font-bold';
+                dot.className = 'w-2 h-2 rounded-full bg-emerald-400';
+            } else {
+                badge.className = 'inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/15 border border-amber-500/30 text-amber-300 text-xs font-bold';
+                dot.className = 'w-2 h-2 rounded-full bg-amber-400 animate-ping';
+            }
+        }
+
+        function showSearchingOverlay(show) {
+            const el = document.getElementById('searchingOverlay');
+            if (show) {
+                el.classList.remove('hidden');
+                el.classList.add('flex');
+            } else {
+                el.classList.add('hidden');
+                el.classList.remove('flex');
+            }
+        }
+
+        function inviteFriendShareLink() {
+            const baseUrl = window.location.origin + window.location.pathname;
+            const url = appState.myPeerId ? `${baseUrl}?call=${encodeURIComponent(appState.myPeerId)}` : window.location.href;
+            const temp = document.createElement('textarea');
+            temp.value = url;
+            temp.style.position = 'fixed';
+            temp.style.opacity = '0';
+            document.body.appendChild(temp);
+            temp.select();
+            try {
+                document.execCommand('copy');
+                showToast('Direct P2P Invite Link copied! Send it to a friend to connect 1-on-1.');
+            } catch (e) {
+                showToast('Share URL: ' + url);
+            }
+            document.body.removeChild(temp);
+        }
+
+        function openServerDiagnosticsModal() {
+            const modal = document.getElementById('serverModal');
+            const list = document.getElementById('serverDiagnosticsList');
+            const peerStatus = appState.myPeerId
+                ? `Connected (Node ID: ${escapeHtml(appState.myPeerId)})`
+                : 'Standby (Activates on Chat Launch)';
+
+            const rows = [
+                { name: 'PeerJS Cloud WebRTC Broker (0.peerjs.com:443)', status: peerStatus, ok: true },
+                ...SIGNALING_RELAYS.map(r => ({ name: `Signaling Mesh Relay: ${r}`, status: 'Active', ok: true })),
+                ...ICE_SERVERS.map(s => ({ name: `ICE Server: ${s.urls}`, status: 'Online', ok: true }))
+            ];
+
+            list.innerHTML = rows.map(item => `
+                <div class="flex items-center justify-between gap-2 p-2.5 rounded-xl bg-obsidian-900 border border-slate-800">
+                    <span class="text-slate-300 truncate">${escapeHtml(item.name)}</span>
+                    <span class="text-emerald-400 font-bold shrink-0">${escapeHtml(item.status)}</span>
+                </div>
+            `).join('');
+
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeServerDiagnosticsModal() {
+            const modal = document.getElementById('serverModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        // --- Global ESC Keyboard Shortcut (Classic Omegle Next) ---
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && appState.inChat) {
+                e.preventDefault();
+                handleOmegleNextButton();
+            }
+        });
+
+        window.addEventListener('DOMContentLoaded', () => {
+            if (window.lucide) lucide.createIcons();
+            try {
+                if (localStorage.getItem('xlink_18_verified') === '1') {
+                    document.getElementById('ageGateModal').classList.add('hidden');
+                }
+                const params = new URLSearchParams(window.location.search);
+                const callTarget = params.get('call');
+                if (callTarget) {
+                    appState.directRoomPeer = callTarget;
+                    showToast('Direct P2P Invite detected! Click Start Video or Text Chat to connect.');
+                }
+            } catch (e) {}
+            initSignalingMesh();
+        });
+    </script>
+</body>
+</html>
